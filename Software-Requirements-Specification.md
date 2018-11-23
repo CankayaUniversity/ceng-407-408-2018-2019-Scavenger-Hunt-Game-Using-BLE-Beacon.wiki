@@ -1,4 +1,4 @@
-Software Requirements Specification of Scavenger Hunt Game Using BLE Beacon
+# Software Requirements Specification of Scavenger Hunt Game Using BLE Beacon
 
 Ümmügülsüm Kaşıkçı, Aslıhan Asena Şahin, and Nuri Akseli
 
@@ -8,7 +8,8 @@ Department of Computer Engineering, Çankaya University, Turkey
 
 November 23, 2018
 
-Table of Contents
+
+## Table of Contents
 
 1. Introduction
 	
@@ -124,7 +125,7 @@ Table of Contents
 
 	3.5.5 Security
 
-List of Figures
+## List of Figures
 
 Figure 1 The Flowchart Diagram of Log In System
 
@@ -138,6 +139,11 @@ Figure 5 The Use Case Diagram of Beacon Operations
 
 Figure 6 The Use Case Diagram of Tracking and Managing System
 
-1. Introduction
-1.1 Purpose
+## 1. Introduction
+### 1.1 Purpose
 The purpose of this document is to define the application that is called the Scavenger Hunt Game Using BLE Beacon. The system is formed with an iBeacon device and a mobile application. This application aims to be a mobile game which is using fun and creative game dynamics in it. Collecting points by doing the specified jobs in the given task list to get the highest point is the goal of this game. This document describes the application. Requirements of the project are given in this document.
+
+### 1.2 Scope
+Nowadays, people’s jobs are becoming monotonous and they want to have fun in their daily lives. In work life, people are may not adapt themselves to their works or workplaces. Else, their lives became boring or they just wanted to interest in other stuffs. Therefore, their work efficiency will decrease. This is same for students. Once a student is feeling bored, they do not want to do anything willingly. This mobile application will be a Scavenger Hunt Game’s mobile version so this application will make people’s jobs funnier. Schools and universities can use it to create teams to get done the given tasks. Or, kids can use it just for fun. This application’s main goal is to make everyday life funnier and adapt people to their living space more easily.
+
+### 1.3 Glossary
