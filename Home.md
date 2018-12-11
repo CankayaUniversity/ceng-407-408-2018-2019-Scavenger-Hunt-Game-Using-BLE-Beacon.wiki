@@ -12,7 +12,9 @@ With scavenger game type you can build very flexible games. In this project, stu
 ### Team Members
 
 [Ümmügülsüm KAŞIKÇI](https://github.com/yesimkaskc)
+
 [Aslıhan Asena ŞAHİN](https://github.com/aasenasahin)
+
 [Nuri AKSELİ](https://github.com/nuriakseli)
 
 ### Advisor
