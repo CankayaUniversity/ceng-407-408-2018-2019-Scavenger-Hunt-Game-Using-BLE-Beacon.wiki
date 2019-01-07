@@ -23,9 +23,13 @@ With scavenger game type you can build very flexible games. In this project, stu
 
 ### [Project Work Plan](https://docs.google.com/spreadsheets/d/13dEVKnXQFvgq4ZhFoQeZGFfHwb7IlL6cxikizsoKOQc/edit?usp=sharing)
 
-### [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/wiki/Literature-Review)
+### [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/wiki/1.-Literature-Review)
 
-### [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/wiki/Software-Requirements-Specification)
+### [Software Requirements Specification](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/wiki/2.-Software-Requirements-Specification)
+
+### [Software Design Descriptions](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/wiki/3.-Software-Design-Descriptions)
 
 ### [Project Website](https://aasenasahin.github.io/scavengerhuntgame/)
+
+### [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project%20Report.pdf)
 
