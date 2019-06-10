@@ -20,9 +20,9 @@ In this project, we developed a mobile Android application which is named as the
 
 ### [Project Web Pape](https://aasenasahin.github.io/scavengerhuntgame/)
 
-### [Project Poster](https://aasenasahin.github.io/scavengerhuntgame/)
+### [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project_Poster.pdf)
 
-### [Project Presentation](https://aasenasahin.github.io/scavengerhuntgame/)
+### [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project_Presentation.pdf)
 
-### [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project%20Report.pdf)
+### [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project_Report_V2.pdf)
 
