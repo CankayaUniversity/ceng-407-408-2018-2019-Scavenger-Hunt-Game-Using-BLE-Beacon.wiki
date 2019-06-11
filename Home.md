@@ -24,5 +24,7 @@ In this project, we developed a mobile Android application which is named as the
 
 ### [Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project_Presentation.pdf)
 
+### [Project Video](https://youtu.be/VdPHoeB9eBk)
+
 ### [Project Report](https://github.com/CankayaUniversity/ceng-407-408-Scavenger-Hunt-Game-Using-BLE-Beacon/blob/master/Project_Report_V2.pdf)
 
